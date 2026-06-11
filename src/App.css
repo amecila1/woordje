@@ -1,0 +1,596 @@
+/* ========================================
+   Design tokens
+   ======================================== */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+
+  --teal-mid: #1D9E75;
+  --teal-light: #E1F5EE;
+  --teal-border: #9FE1CB;
+  --teal-dark: #0F6E56;
+  --teal-deepest: #04342C;
+
+  --badge-neutral-bg: #F1EFE8;
+  --badge-neutral-text: #444441;
+  --badge-informal-bg: #FAEEDA;
+  --badge-informal-text: #633806;
+  --badge-formal-bg: #E6F1FB;
+  --badge-formal-text: #0C447C;
+  --badge-written-bg: #EEEDFE;
+  --badge-written-text: #3C3489;
+
+  --error-bg: #FAEEDA;
+  --error-border: #FAC775;
+  --error-icon: #633806;
+  --error-text: #4A3000;
+
+  --border-radius-lg: 12px;
+  --border-radius-md: 6px;
+
+  --color-text: #1a1a18;
+  --color-text-secondary: #6b6b68;
+  --color-border: #e8e8e4;
+  --color-bg: #f9f9f7;
+  --color-surface: #ffffff;
+}
+
+/* ========================================
+   Reset
+   ======================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: var(--font-sans);
+}
+
+/* ========================================
+   App layout
+   ======================================== */
+.app {
+  min-height: 100vh;
+}
+
+.app-header {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+}
+
+.app-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--teal-deepest);
+  letter-spacing: -0.01em;
+}
+
+.app-subtitle {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-top: 3px;
+}
+
+.app-main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1rem 4rem;
+}
+
+/* ========================================
+   Search bar
+   ======================================== */
+.search-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.search-input {
+  flex: 1;
+  height: 44px;
+  padding: 0 14px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.search-input:focus {
+  border-color: var(--teal-mid);
+  box-shadow: 0 0 0 2px rgba(29, 158, 117, 0.15);
+}
+
+.search-input::placeholder {
+  color: #b0b0ab;
+}
+
+.search-button {
+  height: 44px;
+  padding: 0 20px;
+  font-size: 14px;
+  font-weight: 500;
+  background: var(--teal-mid);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.search-button:hover:not(:disabled) {
+  background: var(--teal-dark);
+}
+
+.search-button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* ========================================
+   Loading state
+   ======================================== */
+.loading-state {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 0;
+}
+
+.loading-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2.5px solid var(--teal-border);
+  border-top-color: var(--teal-mid);
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ========================================
+   Not-found state
+   ======================================== */
+.not-found {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.not-found-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+  color: #c8c8c4;
+}
+
+.not-found-message {
+  font-size: 15px;
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+.not-found-suggestions {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.suggestion-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 14px;
+  color: var(--teal-dark);
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--teal-border);
+  text-underline-offset: 2px;
+}
+
+.suggestion-link:hover {
+  color: var(--teal-mid);
+}
+
+/* ========================================
+   Result cards layout
+   ======================================== */
+.result-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.result-card {
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.result-card > *:last-child {
+  margin-bottom: 0;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.875rem;
+}
+
+/* ---- Word header ---- */
+.word-header {
+  margin-bottom: 1rem;
+}
+
+.word-title {
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--color-text);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.word-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 9px;
+  border-radius: 20px;
+  line-height: 1.6;
+}
+
+.badge-gender {
+  background: #FDE8F0;
+  color: #8C2A52;
+  border: 1px solid #F5ADC8;
+}
+
+.badge-pos {
+  background: var(--badge-neutral-bg);
+  color: var(--badge-neutral-text);
+}
+
+.badge-separable {
+  background: #EAF1FB;
+  color: #2D4E82;
+  border: 1px solid #AABFDE;
+}
+
+.badge-neutral  { background: var(--badge-neutral-bg);  color: var(--badge-neutral-text); }
+.badge-informal { background: var(--badge-informal-bg); color: var(--badge-informal-text); }
+.badge-formal   { background: var(--badge-formal-bg);   color: var(--badge-formal-text); }
+.badge-written  { background: var(--badge-written-bg);  color: var(--badge-written-text); }
+
+/* ---- Definitions ---- */
+.definitions {
+  margin-bottom: 1rem;
+}
+
+.definition-single {
+  font-size: 15px;
+  color: var(--color-text);
+}
+
+.definition-list {
+  padding-left: 1.25rem;
+}
+
+.definition-list li {
+  font-size: 15px;
+  color: var(--color-text);
+  padding: 2px 0;
+}
+
+/* ---- Section label ---- */
+.section-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+/* ========================================
+   Error banner
+   ======================================== */
+.error-banner {
+  display: flex;
+  gap: 10px;
+  background: var(--error-bg);
+  border: 1.5px solid var(--error-border);
+  border-radius: var(--border-radius-md);
+  padding: 12px 14px;
+  margin-bottom: 1rem;
+}
+
+.error-banner-icon {
+  flex-shrink: 0;
+  color: var(--error-icon);
+  margin-top: 1px;
+}
+
+.error-banner-text {
+  font-size: 14px;
+  color: var(--error-text);
+  line-height: 1.5;
+}
+
+/* ========================================
+   CEFR examples
+   ======================================== */
+.cefr-examples {
+  margin-bottom: 1.5rem;
+}
+
+.cefr-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cefr-card {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.15s;
+  user-select: none;
+}
+
+.cefr-card:hover {
+  border-color: var(--teal-border);
+}
+
+.cefr-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+}
+
+.cefr-level-badge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  border: 1px solid var(--teal-border);
+  padding: 1px 7px;
+  border-radius: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cefr-dutch {
+  flex: 1;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.cefr-chevron {
+  flex-shrink: 0;
+  color: #c0c0bb;
+  transition: transform 0.15s, color 0.15s;
+}
+
+.cefr-card.revealed .cefr-chevron {
+  transform: rotate(180deg);
+  color: var(--teal-mid);
+}
+
+.cefr-english {
+  padding: 8px 12px 10px;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  font-style: italic;
+  border-top: 1px solid var(--color-border);
+}
+
+.highlight {
+  background: #9FE1CB;
+  color: #04342C;
+  padding: 0 3px;
+  border-radius: 3px;
+}
+
+/* ========================================
+   Conjugation table
+   ======================================== */
+.conjugation-table {
+  margin-bottom: 1.5rem;
+}
+
+.conjugation-section {
+  margin-bottom: 1rem;
+}
+
+.conjugation-section:last-child {
+  margin-bottom: 0;
+}
+
+.conjugation-section-title {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.conjugation-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.conjugation-row {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  font-size: 14px;
+  padding: 4px 0;
+  border-bottom: 1px solid #f0f0ec;
+}
+
+.conjugation-row:last-child {
+  border-bottom: none;
+}
+
+.conjugation-form {
+  font-weight: 600;
+  color: var(--color-text);
+  min-width: 150px;
+  flex-shrink: 0;
+}
+
+.conjugation-example {
+  color: var(--color-text-secondary);
+}
+
+/* ========================================
+   Related words
+   ======================================== */
+.related-words {
+  margin-bottom: 1.5rem;
+}
+
+.related-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.related-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+}
+
+.related-group-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.related-group-label.informal {
+  background: var(--badge-informal-bg);
+  color: var(--badge-informal-text);
+}
+
+.related-group-label.formal {
+  background: var(--badge-formal-bg);
+  color: var(--badge-formal-text);
+}
+
+.related-group-label.written {
+  background: var(--badge-written-bg);
+  color: var(--badge-written-text);
+}
+
+.related-words-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  padding-top: 2px;
+}
+
+.related-word-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 13px;
+  font-family: var(--font-sans);
+  color: var(--teal-dark);
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--teal-border);
+  text-underline-offset: 2px;
+}
+
+.related-word-link:hover {
+  color: var(--teal-mid);
+  text-decoration-color: var(--teal-mid);
+}
+
+/* ========================================
+   Word family
+   ======================================== */
+.word-family-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.word-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  border: 1px solid var(--teal-border);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.word-chip:hover {
+  background: var(--teal-border);
+  color: var(--teal-deepest);
+  border-color: var(--teal-mid);
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+@media (max-width: 480px) {
+  .app-header {
+    padding: 2rem 1rem 1.5rem;
+  }
+
+  .result-card {
+    padding: 1rem 1.25rem;
+  }
+
+  .conjugation-form {
+    min-width: 120px;
+  }
+}

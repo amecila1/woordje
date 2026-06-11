@@ -1,0 +1,86 @@
+[
+  {
+    "word": "inburgeren",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["in", "burgeren"],
+    "gender": null,
+    "definitions": [
+      "to integrate into society, to become naturalised",
+      "to become established or accepted (of a custom or word)"
+    ],
+    "register": null,
+    "common_errors": "Don't confuse with 'immigreren' (to immigrate). 'Inburgeren' implies actively adopting the culture and customs of the new country.",
+    "word_family": ["inburgering", "ingeburgerd", "burgeren"],
+    "examples": {
+      "a1": { "nl": "Hij wil graag inburgeren in Nederland.", "en": "He would like to integrate into the Netherlands." },
+      "b1": { "nl": "Ze heeft hard gewerkt om in te burgeren in haar nieuwe woonplaats.", "en": "She worked hard to integrate into her new hometown." },
+      "c1": { "nl": "Het beleid is gericht op het bevorderen van inburgering onder nieuwkomers.", "en": "The policy is aimed at promoting integration among newcomers." }
+    },
+    "conjugations": {
+      "present": [
+        { "form": "ik burgereer in", "example": "Ik burgereer langzaam in." },
+        { "form": "jij burgert in", "example": "Jij burgert snel in." },
+        { "form": "hij/zij burgert in", "example": "Zij burgert goed in." }
+      ],
+      "simple_past": [
+        { "form": "ik burgerde in", "example": "Ik burgerde vorig jaar in." },
+        { "form": "jij burgerde in", "example": "Jij burgerde snel in." }
+      ],
+      "perfect": [
+        { "form": "ik ben ingeburgerd", "example": "Ik ben volledig ingeburgerd." }
+      ]
+    },
+    "related_words": {
+      "informal": ["erbij horen"],
+      "formal": ["naturaliseren", "assimileren"],
+      "written": ["integreren"]
+    }
+  },
+  {
+    "word": "gedachte",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": [
+      "thought, idea",
+      "notion, concept"
+    ],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["denken", "nadenken", "gedachteloos", "gedachtegang"],
+    "examples": {
+      "a1": { "nl": "Ik heb een gedachte.", "en": "I have a thought." },
+      "b1": { "nl": "De gedachte aan vakantie maakt haar blij.", "en": "The thought of a holiday makes her happy." },
+      "c1": { "nl": "Zijn gedachtegang is moeilijk te volgen zonder de context.", "en": "His line of thought is hard to follow without the context." }
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["idee", "inval"],
+      "formal": ["overweging", "beschouwing"],
+      "written": ["concept", "notie"]
+    }
+  },
+  {
+    "word": "ontevreden",
+    "part_of_speech": "adjective",
+    "gender": null,
+    "definitions": [
+      "dissatisfied, discontented",
+      "unhappy (with a situation)"
+    ],
+    "register": null,
+    "common_errors": "The opposite is 'tevreden' (satisfied). Don't use 'onblij' as a direct antonym — it is not standard Dutch.",
+    "word_family": ["tevredenheid", "ontevredenheid", "tevreden", "tevredenstellen"],
+    "examples": {
+      "a1": { "nl": "Hij is ontevreden.", "en": "He is dissatisfied." },
+      "b1": { "nl": "Ze is ontevreden over haar resultaten op school.", "en": "She is dissatisfied with her results at school." },
+      "c1": { "nl": "De werknemers uitten hun ontevredenheid over de nieuwe regels.", "en": "The employees expressed their dissatisfaction with the new rules." }
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["niet blij", "niet tevreden"],
+      "formal": ["misnoegd", "onvoldaan"],
+      "written": ["onbevredigd"]
+    }
+  }
+]
