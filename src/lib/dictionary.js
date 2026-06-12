@@ -1,6 +1,13 @@
-import entries from '../data/dictionary.json';
+import { supabase } from '../utils/supabase';
 
-export function searchWord(query) {
+export async function searchWord(query) {
   const normalized = query.trim().toLowerCase();
-  return entries.find(entry => entry.word === normalized) ?? null;
+  const { data, error } = await supabase
+    .from('words')
+    .select('*')
+    .eq('word', normalized)
+    .single();
+
+  if (error || !data) return null;
+  return data;
 }

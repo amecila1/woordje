@@ -80,7 +80,1713 @@
     "related_words": {
       "informal": ["niet blij", "niet tevreden"],
       "formal": ["misnoegd", "onvoldaan"],
-      "written": ["onbevredigd"]
+      "written": ["onbevredigd"],
+      "antonyms": ["tevreden", "blij", "content"]
+    }
+  },
+  {
+    "word": "aandacht",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["attention", "focus, concentration"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aandachtig", "aandachtspunt", "opmerkzaamheid"],
+    "examples": {
+      "a1": {"nl": "Geef aandacht aan je huiswerk.", "en": "Pay attention to your homework."},
+      "b1": {"nl": "Ze trok de aandacht van iedereen in de zaal.", "en": "She attracted everyone's attention in the room."},
+      "c1": {"nl": "Het project vereist volledige aandacht en toewijding van het hele team.", "en": "The project requires full attention and dedication from the entire team."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["concentratie", "focus"],
+      "written": ["opmerkzaamheid", "alertheid"]
+    }
+  },
+  {
+    "word": "aangeven",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "geven"],
+    "definitions": ["to indicate, to point out", "to hand (something to someone)", "to report (to the authorities)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aangifte", "aangever", "geven"],
+    "examples": {
+      "a1": {"nl": "Hij geeft aan dat hij moe is.", "en": "He indicates that he is tired."},
+      "b1": {"nl": "Ze gaf haar paspoort aan de grensbeambte.", "en": "She handed her passport to the border officer."},
+      "c1": {"nl": "De minister gaf aan dat er nieuwe maatregelen zouden worden genomen.", "en": "The minister indicated that new measures would be taken."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik geef aan", "example": "Ik geef aan dat ik het niet eens ben."},
+        {"form": "jij geeft aan", "example": "Jij geeft aan wanneer je klaar bent."},
+        {"form": "hij/zij geeft aan", "example": "Hij geeft aan wat hij nodig heeft."}
+      ],
+      "simple_past": [
+        {"form": "ik gaf aan", "example": "Ik gaf aan dat ik hulp nodig had."},
+        {"form": "jij gaf aan", "example": "Jij gaf aan dat je zou komen."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangegeven", "example": "Ik heb aangegeven dat ik niet beschikbaar ben."}
+      ]
+    },
+    "related_words": {
+      "informal": ["zeggen", "doorgeven"],
+      "formal": ["mededelen", "rapporteren"],
+      "written": ["kenbaar maken"]
+    }
+  },
+  {
+    "word": "aankijken",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "kijken"],
+    "definitions": ["to look at, to stare at"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["kijken", "aankijker"],
+    "examples": {
+      "a1": {"nl": "Hij kijkt haar aan.", "en": "He looks at her."},
+      "b1": {"nl": "Ze keek hem verbaasd aan toen hij binnenkwam.", "en": "She looked at him in surprise when he came in."},
+      "c1": {"nl": "De rechter keek de verdachte streng aan voordat hij zijn vonnis uitsprak.", "en": "The judge looked sternly at the suspect before pronouncing his verdict."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik kijk aan", "example": "Ik kijk hem aan."},
+        {"form": "jij kijkt aan", "example": "Jij kijkt me niet aan."},
+        {"form": "hij/zij kijkt aan", "example": "Ze kijkt hem aan."}
+      ],
+      "simple_past": [
+        {"form": "ik keek aan", "example": "Ik keek haar verbaasd aan."},
+        {"form": "jij keek aan", "example": "Jij keek me niet aan."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangekeken", "example": "Ik heb hem de hele tijd aangekeken."}
+      ]
+    },
+    "related_words": {
+      "informal": ["bekijken", "aanstaren"],
+      "formal": ["beschouwen", "observeren"]
+    }
+  },
+  {
+    "word": "aankondigen",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "kondigen"],
+    "definitions": ["to announce, to declare"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aankondiging"],
+    "examples": {
+      "a1": {"nl": "De leraar kondigt een toets aan.", "en": "The teacher announces a test."},
+      "b1": {"nl": "De burgemeester kondigde nieuwe plannen aan voor de stad.", "en": "The mayor announced new plans for the city."},
+      "c1": {"nl": "De minister-president kondigde aan dat de vergadering zou worden uitgesteld vanwege onvoorziene omstandigheden.", "en": "The prime minister announced that the meeting would be postponed due to unforeseen circumstances."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik kondig aan", "example": "Ik kondig een verandering aan."},
+        {"form": "jij kondigt aan", "example": "Jij kondigt het nieuws aan."},
+        {"form": "hij/zij kondigt aan", "example": "Hij kondigt zijn vertrek aan."}
+      ],
+      "simple_past": [
+        {"form": "ik kondigde aan", "example": "Ik kondigde de uitslag aan."},
+        {"form": "jij kondigde aan", "example": "Jij kondigde het feest aan."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangekondigd", "example": "Ik heb de vergadering aangekondigd."}
+      ]
+    },
+    "related_words": {
+      "informal": ["zeggen", "bekendmaken"],
+      "formal": ["bekendmaken", "proclameren"],
+      "written": ["afkondigen"]
+    }
+  },
+  {
+    "word": "aanleiding",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["reason, cause", "occasion, motive"],
+    "register": null,
+    "common_errors": "Don't confuse with 'reden' — 'aanleiding' specifically implies something that triggers or prompts an action, while 'reden' is a more general word for reason.",
+    "word_family": ["leiden", "aanleider", "aanleiding geven"],
+    "examples": {
+      "a1": {"nl": "Wat is de aanleiding voor dit feest?", "en": "What is the reason for this party?"},
+      "b1": {"nl": "Het incident was de aanleiding voor een groot debat in het parlement.", "en": "The incident was the trigger for a major debate in parliament."},
+      "c1": {"nl": "De aanleiding voor zijn besluit bleef onduidelijk, ondanks herhaalde verzoeken om een verklaring.", "en": "The reason for his decision remained unclear, despite repeated requests for an explanation."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["reden", "motief", "oorzaak"],
+      "written": ["beweegreden"]
+    }
+  },
+  {
+    "word": "aanmelden",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "melden"],
+    "reflexive": true,
+    "definitions": ["to register, to sign up", "to report (somewhere)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aanmelding", "melden", "melding"],
+    "examples": {
+      "a1": {"nl": "Ik meld me aan voor de cursus.", "en": "I sign up for the course."},
+      "b1": {"nl": "Ze meldde zich aan bij de receptie van het hotel.", "en": "She reported to the hotel reception."},
+      "c1": {"nl": "Alle deelnemers dienen zich uiterlijk twee weken voor aanvang aan te melden via het online portaal.", "en": "All participants must register no later than two weeks before the start via the online portal."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik meld me aan", "example": "Ik meld me aan voor de nieuwsbrief."},
+        {"form": "jij meldt je aan", "example": "Jij meldt je aan bij de balie."},
+        {"form": "hij/zij meldt zich aan", "example": "Hij meldt zich aan voor de wedstrijd."}
+      ],
+      "simple_past": [
+        {"form": "ik meldde me aan", "example": "Ik meldde me aan voor de conferentie."},
+        {"form": "jij meldde je aan", "example": "Jij meldde je aan bij de ingang."}
+      ],
+      "perfect": [
+        {"form": "ik heb me aangemeld", "example": "Ik heb me aangemeld voor de training."}
+      ]
+    },
+    "related_words": {
+      "informal": ["opgeven", "inschrijven"],
+      "formal": ["registreren", "inschrijven"]
+    }
+  },
+  {
+    "word": "aanmoedigen",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "moedigen"],
+    "definitions": ["to encourage, to cheer on"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aanmoediging", "moed", "moedig"],
+    "examples": {
+      "a1": {"nl": "De fans moedigen het team aan.", "en": "The fans cheer on the team."},
+      "b1": {"nl": "Haar ouders moedigden haar aan om door te gaan met haar studie.", "en": "Her parents encouraged her to continue her studies."},
+      "c1": {"nl": "De organisatie moedigt bedrijven aan om duurzamere praktijken te adopteren.", "en": "The organisation encourages companies to adopt more sustainable practices."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik moedig aan", "example": "Ik moedig hem aan."},
+        {"form": "jij moedigt aan", "example": "Jij moedigt de spelers aan."},
+        {"form": "hij/zij moedigt aan", "example": "Ze moedigt haar vrienden aan."}
+      ],
+      "simple_past": [
+        {"form": "ik moedigde aan", "example": "Ik moedigde hem aan om te solliciteren."},
+        {"form": "jij moedigde aan", "example": "Jij moedigde me aan."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangemoedigd", "example": "Ik heb hem altijd aangemoedigd."}
+      ]
+    },
+    "related_words": {
+      "informal": ["aanvuren", "supporten"],
+      "formal": ["stimuleren", "bevorderen"],
+      "written": ["aansporen"]
+    }
+  },
+  {
+    "word": "aanpassen",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "passen"],
+    "reflexive": true,
+    "definitions": ["to adjust, to modify", "to adapt (oneself) — used reflexively as 'zich aanpassen'"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aanpassing", "aanpassingsvermogen", "passen"],
+    "examples": {
+      "a1": {"nl": "Hij past zijn plan aan.", "en": "He adjusts his plan."},
+      "b1": {"nl": "Ze paste zich snel aan haar nieuwe omgeving aan.", "en": "She quickly adapted to her new surroundings."},
+      "c1": {"nl": "Het beleid moet worden aangepast aan de snel veranderende economische omstandigheden.", "en": "The policy needs to be adjusted to the rapidly changing economic circumstances."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik pas aan", "example": "Ik pas mijn schema aan."},
+        {"form": "jij past aan", "example": "Jij past je gedrag aan."},
+        {"form": "hij/zij past aan", "example": "Hij past zich aan de situatie aan."}
+      ],
+      "simple_past": [
+        {"form": "ik paste aan", "example": "Ik paste mijn aanpak aan."},
+        {"form": "jij paste aan", "example": "Jij paste je aan de regels aan."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangepast", "example": "Ik heb mijn verwachtingen aangepast."}
+      ]
+    },
+    "related_words": {
+      "informal": ["veranderen", "bijstellen"],
+      "formal": ["modificeren", "herzien"],
+      "written": ["adapteren"]
+    }
+  },
+  {
+    "word": "aanraden",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "raden"],
+    "definitions": ["to recommend, to advise"],
+    "register": null,
+    "common_errors": "Don't confuse with 'adviseren' — 'aanraden' implies a personal suggestion, while 'adviseren' is more formal and professional.",
+    "word_family": ["raad", "aanbeveling", "raden"],
+    "examples": {
+      "a1": {"nl": "Ik raad dit boek aan.", "en": "I recommend this book."},
+      "b1": {"nl": "De dokter raadde hem aan meer te bewegen.", "en": "The doctor advised him to exercise more."},
+      "c1": {"nl": "De commissie raadde aan om de procedure te herzien alvorens verdere stappen te ondernemen.", "en": "The committee recommended reviewing the procedure before taking further steps."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik raad aan", "example": "Ik raad dit restaurant aan."},
+        {"form": "jij raadt aan", "example": "Jij raadt me aan te wachten."},
+        {"form": "hij/zij raadt aan", "example": "Hij raadt haar aan een arts te bezoeken."}
+      ],
+      "simple_past": [
+        {"form": "ik raadde aan", "example": "Ik raadde hem aan om te stoppen."},
+        {"form": "jij raadde aan", "example": "Jij raadde me aan geduldig te zijn."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangeraden", "example": "Ik heb haar aangeraden een advocaat te nemen."}
+      ]
+    },
+    "related_words": {
+      "informal": ["tippen", "voorstellen"],
+      "formal": ["aanbevelen", "adviseren"]
+    }
+  },
+  {
+    "word": "aanraken",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "raken"],
+    "definitions": ["to touch"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aanraking", "raken"],
+    "examples": {
+      "a1": {"nl": "Raak het niet aan!", "en": "Don't touch it!"},
+      "b1": {"nl": "Ze raakte zijn hand zachtjes aan.", "en": "She gently touched his hand."},
+      "c1": {"nl": "Het kunstwerk mag onder geen beding worden aangeraakt door bezoekers.", "en": "The artwork must under no circumstances be touched by visitors."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik raak aan", "example": "Ik raak het niet aan."},
+        {"form": "jij raakt aan", "example": "Jij raakt de wond aan."},
+        {"form": "hij/zij raakt aan", "example": "Hij raakt haar schouder aan."}
+      ],
+      "simple_past": [
+        {"form": "ik raakte aan", "example": "Ik raakte de knop per ongeluk aan."},
+        {"form": "jij raakte aan", "example": "Jij raakte hem zachtjes aan."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangeraakt", "example": "Ik heb het schilderij niet aangeraakt."}
+      ]
+    },
+    "related_words": {
+      "informal": ["betasten", "pakken"],
+      "formal": ["beroeren"],
+      "written": ["betasten"]
+    }
+  },
+  {
+    "word": "aansluiten",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "sluiten"],
+    "definitions": ["to connect, to plug in", "to join, to link up"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aansluiting", "aansluitend", "sluiten"],
+    "examples": {
+      "a1": {"nl": "Sluit de kabel aan.", "en": "Connect the cable."},
+      "b1": {"nl": "De nieuwe medewerker sloot snel aan bij het team.", "en": "The new employee quickly joined the team."},
+      "c1": {"nl": "Het systeem kan worden aangesloten op bestaande infrastructuur zonder grote aanpassingen.", "en": "The system can be connected to existing infrastructure without major modifications."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik sluit aan", "example": "Ik sluit de printer aan."},
+        {"form": "jij sluit aan", "example": "Jij sluit je aan bij de groep."},
+        {"form": "hij/zij sluit aan", "example": "Hij sluit de computer aan."}
+      ],
+      "simple_past": [
+        {"form": "ik sloot aan", "example": "Ik sloot de televisie aan."},
+        {"form": "jij sloot aan", "example": "Jij sloot je aan bij de club."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangesloten", "example": "Ik heb de lampen aangesloten."}
+      ]
+    },
+    "related_words": {
+      "informal": ["inpluggen", "meedoen"],
+      "formal": ["verbinden", "koppelen"]
+    }
+  },
+  {
+    "word": "aanspreken",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "spreken"],
+    "definitions": ["to address (someone)", "to appeal to, to resonate with"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aanspreekvorm", "spreken", "aanspreekbaar"],
+    "examples": {
+      "a1": {"nl": "Hij spreekt haar aan.", "en": "He addresses her."},
+      "b1": {"nl": "Die muziek spreekt me echt aan.", "en": "That music really appeals to me."},
+      "c1": {"nl": "De manager sprak de medewerker aan op zijn gedrag tijdens de vergadering.", "en": "The manager addressed the employee about his behaviour during the meeting."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik spreek aan", "example": "Ik spreek hem aan op zijn gedrag."},
+        {"form": "jij spreekt aan", "example": "Jij spreekt me aan."},
+        {"form": "hij/zij spreekt aan", "example": "Het idee spreekt haar aan."}
+      ],
+      "simple_past": [
+        {"form": "ik sprak aan", "example": "Ik sprak hem aan in de gang."},
+        {"form": "jij sprak aan", "example": "Jij sprak haar vriendelijk aan."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangesproken", "example": "Ik heb hem aangesproken over het probleem."}
+      ]
+    },
+    "related_words": {
+      "informal": ["benaderen", "aanklampten"],
+      "formal": ["toespreken", "benaderen"]
+    }
+  },
+  {
+    "word": "aantal",
+    "part_of_speech": "noun",
+    "gender": "het",
+    "definitions": ["number, quantity, amount"],
+    "register": null,
+    "common_errors": "Note that 'een aantal' (a number of) takes a plural verb: 'Een aantal mensen zijn aanwezig' — not 'is aanwezig'.",
+    "word_family": ["tellen", "talrijk", "aantallen"],
+    "examples": {
+      "a1": {"nl": "Een groot aantal mensen is aanwezig.", "en": "A large number of people are present."},
+      "b1": {"nl": "Het aantal studenten dat kiest voor technische studies is gestegen.", "en": "The number of students choosing technical studies has increased."},
+      "c1": {"nl": "Het totale aantal slachtoffers kon pas na grondig onderzoek worden vastgesteld.", "en": "The total number of victims could only be determined after thorough investigation."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["hoeveelheid", "kwantiteit"],
+      "written": ["kwantum"]
+    }
+  },
+  {
+    "word": "aantrekken",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["aan", "trekken"],
+    "definitions": ["to put on (clothing)", "to attract"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aantrekkelijk", "aantrekkingskracht", "trekken"],
+    "examples": {
+      "a1": {"nl": "Trek je jas aan.", "en": "Put on your coat."},
+      "b1": {"nl": "De stad trekt elk jaar veel toeristen aan.", "en": "The city attracts many tourists every year."},
+      "c1": {"nl": "Het nieuwe beleid trok de aandacht van internationale investeerders.", "en": "The new policy attracted the attention of international investors."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik trek aan", "example": "Ik trek mijn schoenen aan."},
+        {"form": "jij trekt aan", "example": "Jij trekt je jas aan."},
+        {"form": "hij/zij trekt aan", "example": "Het evenement trekt veel publiek aan."}
+      ],
+      "simple_past": [
+        {"form": "ik trok aan", "example": "Ik trok mijn laarzen aan."},
+        {"form": "jij trok aan", "example": "Jij trok een trui aan."}
+      ],
+      "perfect": [
+        {"form": "ik heb aangetrokken", "example": "Ik heb mijn beste kleren aangetrokken."}
+      ]
+    },
+    "related_words": {
+      "informal": ["aandoen", "pakken"],
+      "formal": ["aankleden", "aanlokken"]
+    }
+  },
+  {
+    "word": "aanwezig",
+    "part_of_speech": "adjective",
+    "definitions": ["present, in attendance"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aanwezigheid", "aanwezige", "afwezig"],
+    "examples": {
+      "a1": {"nl": "Ben jij aanwezig morgen?", "en": "Will you be present tomorrow?"},
+      "b1": {"nl": "Alle studenten waren aanwezig bij het college.", "en": "All students were present at the lecture."},
+      "c1": {"nl": "De directeur was aanwezig bij de openingsceremonie van het nieuwe gebouw.", "en": "The director was present at the opening ceremony of the new building."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["present", "beschikbaar"],
+      "antonyms": ["afwezig"]
+    }
+  },
+  {
+    "word": "aarde",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["earth, soil, ground", "the Earth (planet)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["aarden", "aards", "aardbol", "aardappel"],
+    "examples": {
+      "a1": {"nl": "De aarde is rond.", "en": "The Earth is round."},
+      "b1": {"nl": "De planten groeien goed in deze aarde.", "en": "The plants grow well in this soil."},
+      "c1": {"nl": "De opwarming van de aarde is een van de grootste uitdagingen van onze tijd.", "en": "The warming of the Earth is one of the greatest challenges of our time."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["grond", "bodem"],
+      "written": ["terra"]
+    }
+  },
+  {
+    "word": "absoluut",
+    "part_of_speech": "adjective",
+    "definitions": ["absolute, complete", "absolutely (used for emphasis or agreement)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["absolutisme", "absoluutheid"],
+    "examples": {
+      "a1": {"nl": "Absoluut niet!", "en": "Absolutely not!"},
+      "b1": {"nl": "Dit is absoluut de beste film die ik ooit heb gezien.", "en": "This is absolutely the best film I have ever seen."},
+      "c1": {"nl": "In een absolute monarchie heeft de vorst onbeperkte macht.", "en": "In an absolute monarchy, the monarch has unlimited power."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["helemaal", "totaal"],
+      "formal": ["volstrekt", "onvoorwaardelijk"]
+    }
+  },
+  {
+    "word": "academie",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["academy, institute of higher education or arts"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["academisch", "academicus"],
+    "examples": {
+      "a1": {"nl": "Ze studeert aan de muziekacademie.", "en": "She studies at the music academy."},
+      "b1": {"nl": "De academie biedt cursussen aan voor professionele kunstenaars.", "en": "The academy offers courses for professional artists."},
+      "c1": {"nl": "De Koninklijke Academie voor Wetenschappen publiceerde een baanbrekend rapport over klimaatverandering.", "en": "The Royal Academy of Sciences published a groundbreaking report on climate change."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["instituut", "hogeschool"],
+      "written": ["instelling"]
+    }
+  },
+  {
+    "word": "accepteren",
+    "part_of_speech": "verb",
+    "definitions": ["to accept, to agree to"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["acceptatie", "acceptabel", "onacceptabel"],
+    "examples": {
+      "a1": {"nl": "Ik accepteer je uitnodiging.", "en": "I accept your invitation."},
+      "b1": {"nl": "Ze accepteerde de voorwaarden van het contract zonder vragen.", "en": "She accepted the terms of the contract without questions."},
+      "c1": {"nl": "De organisatie weigerde de donatie te accepteren vanwege ethische bezwaren.", "en": "The organisation refused to accept the donation due to ethical objections."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik accepteer", "example": "Ik accepteer de uitkomst."},
+        {"form": "jij accepteert", "example": "Jij accepteert het aanbod."},
+        {"form": "hij/zij accepteert", "example": "Hij accepteert geen excuses."}
+      ],
+      "simple_past": [
+        {"form": "ik accepteerde", "example": "Ik accepteerde zijn verontschuldiging."},
+        {"form": "jij accepteerde", "example": "Jij accepteerde de voorwaarden."}
+      ],
+      "perfect": [
+        {"form": "ik heb geaccepteerd", "example": "Ik heb het aanbod geaccepteerd."}
+      ]
+    },
+    "related_words": {
+      "informal": ["oké vinden", "akkoord gaan"],
+      "formal": ["aanvaarden", "goedkeuren"]
+    }
+  },
+  {
+    "word": "achteraf",
+    "part_of_speech": "adverb",
+    "definitions": ["afterwards, in retrospect", "at the back (of a space)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["achter", "achterkant", "nadien"],
+    "examples": {
+      "a1": {"nl": "Achteraf was het een goed idee.", "en": "In retrospect it was a good idea."},
+      "b1": {"nl": "Achteraf gezien hadden we een andere keuze moeten maken.", "en": "In retrospect, we should have made a different choice."},
+      "c1": {"nl": "Achteraf bleek dat de beslissing verstrekkende gevolgen had voor het bedrijf.", "en": "In retrospect, it turned out that the decision had far-reaching consequences for the company."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["later", "terugkijkend"],
+      "formal": ["naderhand", "retrospectief"]
+    }
+  },
+  {
+    "word": "actief",
+    "part_of_speech": "adjective",
+    "definitions": ["active, busy", "in active use or service"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["activiteit", "activeren", "activisme", "inactief"],
+    "examples": {
+      "a1": {"nl": "Hij is heel actief.", "en": "He is very active."},
+      "b1": {"nl": "Ze is actief betrokken bij de lokale sportvereniging.", "en": "She is actively involved in the local sports club."},
+      "c1": {"nl": "Het bedrijf is actief in meer dan twintig landen wereldwijd.", "en": "The company is active in more than twenty countries worldwide."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["druk", "bezig"],
+      "formal": ["werkzaam", "operationeel"],
+      "antonyms": ["inactief", "passief"]
+    }
+  },
+  {
+    "word": "activiteit",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["activity, action"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["actief", "activeren", "activisme"],
+    "examples": {
+      "a1": {"nl": "Wat is jouw favoriete activiteit?", "en": "What is your favourite activity?"},
+      "b1": {"nl": "De school organiseert buitenschoolse activiteiten voor de leerlingen.", "en": "The school organises extracurricular activities for the students."},
+      "c1": {"nl": "De economische activiteit in de regio is de afgelopen jaren aanzienlijk toegenomen.", "en": "Economic activity in the region has increased considerably in recent years."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["bezigheid", "hobby"],
+      "formal": ["handeling", "werkzaamheid"]
+    }
+  },
+  {
+    "word": "adviseren",
+    "part_of_speech": "verb",
+    "definitions": ["to advise, to counsel"],
+    "register": null,
+    "common_errors": "Don't confuse with 'aanraden' — 'adviseren' is more formal and professional, while 'aanraden' implies a personal suggestion.",
+    "word_family": ["advies", "adviseur", "raadgever"],
+    "examples": {
+      "a1": {"nl": "De dokter adviseert me te rusten.", "en": "The doctor advises me to rest."},
+      "b1": {"nl": "Hij adviseerde zijn klanten over de beste investeringen.", "en": "He advised his clients on the best investments."},
+      "c1": {"nl": "De commissie adviseerde de minister om het wetsvoorstel te herzien.", "en": "The committee advised the minister to revise the bill."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik adviseer", "example": "Ik adviseer je om te wachten."},
+        {"form": "jij adviseert", "example": "Jij adviseert de klant."},
+        {"form": "hij/zij adviseert", "example": "Ze adviseert de directie."}
+      ],
+      "simple_past": [
+        {"form": "ik adviseerde", "example": "Ik adviseerde hem om hulp te zoeken."},
+        {"form": "jij adviseerde", "example": "Jij adviseerde de groep."}
+      ],
+      "perfect": [
+        {"form": "ik heb geadviseerd", "example": "Ik heb hem geadviseerd een advocaat te nemen."}
+      ]
+    },
+    "related_words": {
+      "informal": ["aanraden", "zeggen"],
+      "formal": ["aanbevelen", "consulteren"]
+    }
+  },
+  {
+    "word": "advocaat",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["lawyer, solicitor", "advocaat (a Dutch egg-based liqueur)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["advocatuur", "advocatenkantoor", "verdediger"],
+    "examples": {
+      "a1": {"nl": "Mijn advocaat belt morgen.", "en": "My lawyer calls tomorrow."},
+      "b1": {"nl": "Ze heeft een advocaat ingehuurd om haar te helpen bij het contract.", "en": "She has hired a lawyer to help her with the contract."},
+      "c1": {"nl": "De advocaat bepleitte de zaak met grote overtuigingskracht voor de rechtbank.", "en": "The lawyer argued the case with great persuasiveness before the court."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["jurist", "rechtsgeleerde"],
+      "written": ["raadsman", "raadsvrouw"]
+    }
+  },
+  {
+    "word": "afdeling",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["department, division, section"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afdelingshoofd", "verdelen", "delen"],
+    "examples": {
+      "a1": {"nl": "Welke afdeling zoek je?", "en": "Which department are you looking for?"},
+      "b1": {"nl": "Ze werkt op de afdeling marketing van een groot bedrijf.", "en": "She works in the marketing department of a large company."},
+      "c1": {"nl": "De afdeling onderzoek en ontwikkeling speelt een cruciale rol in de groeistrategie van het bedrijf.", "en": "The research and development department plays a crucial role in the company's growth strategy."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["divisie", "sectie", "departement"],
+      "written": ["eenheid"]
+    }
+  },
+  {
+    "word": "afhangen",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "hangen"],
+    "definitions": ["to depend (on)"],
+    "register": null,
+    "common_errors": "Almost always used in the phrase 'het hangt af van...' (it depends on...). Don't say 'het depends' — 'afhangen van' is the correct construction.",
+    "word_family": ["afhankelijk", "afhankelijkheid", "onafhankelijk"],
+    "examples": {
+      "a1": {"nl": "Het hangt van het weer af.", "en": "It depends on the weather."},
+      "b1": {"nl": "Of we gaan hangt af van de situatie.", "en": "Whether we go depends on the situation."},
+      "c1": {"nl": "De uitkomst hangt af van een groot aantal factoren die buiten onze controle liggen.", "en": "The outcome depends on a large number of factors outside our control."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik hang af", "example": "Ik hang af van zijn beslissing."},
+        {"form": "jij hangt af", "example": "Het hangt af van jou."},
+        {"form": "hij/zij hangt af", "example": "Het hangt af van de omstandigheden."}
+      ],
+      "simple_past": [
+        {"form": "ik hing af", "example": "Het hing af van het budget."},
+        {"form": "jij hing af", "example": "Jij hing af van anderen."}
+      ],
+      "perfect": [
+        {"form": "ik heb afgehangen", "example": "Het heeft altijd van hem afgehangen."}
+      ]
+    },
+    "related_words": {
+      "formal": ["afhankelijk zijn van", "contingent zijn op"]
+    }
+  },
+  {
+    "word": "afronden",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "ronden"],
+    "definitions": ["to round up (a number)", "to finish, to wrap up"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afronding", "rond", "afrondingsfout"],
+    "examples": {
+      "a1": {"nl": "Rond het bedrag af.", "en": "Round up the amount."},
+      "b1": {"nl": "Ze rondde het project af voor de deadline.", "en": "She wrapped up the project before the deadline."},
+      "c1": {"nl": "Na jaren van onderzoek heeft de wetenschapper zijn bevindingen afgerond en gepubliceerd.", "en": "After years of research, the scientist has concluded his findings and published them."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik rond af", "example": "Ik rond het cijfer af."},
+        {"form": "jij rondt af", "example": "Jij rondt het werk af."},
+        {"form": "hij/zij rondt af", "example": "Ze rondt de vergadering af."}
+      ],
+      "simple_past": [
+        {"form": "ik rondde af", "example": "Ik rondde mijn presentatie af."},
+        {"form": "jij rondde af", "example": "Jij rondde het project af."}
+      ],
+      "perfect": [
+        {"form": "ik heb afgerond", "example": "Ik heb mijn studie afgerond."}
+      ]
+    },
+    "related_words": {
+      "informal": ["afmaken", "klaar maken"],
+      "formal": ["voltooien", "afsluiten"]
+    }
+  },
+  {
+    "word": "afsluiten",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "sluiten"],
+    "definitions": ["to close, to shut off", "to conclude (a deal or contract)", "to block off"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afsluiting", "sluiten", "afsluiter"],
+    "examples": {
+      "a1": {"nl": "Sluit de deur af.", "en": "Lock the door."},
+      "b1": {"nl": "Ze sloot een verzekering af.", "en": "She took out an insurance policy."},
+      "c1": {"nl": "De politie sloot de straat af na het ernstige incident.", "en": "The police closed off the street after the serious incident."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik sluit af", "example": "Ik sluit de dag af."},
+        {"form": "jij sluit af", "example": "Jij sluit het contract af."},
+        {"form": "hij/zij sluit af", "example": "Hij sluit de winkel af."}
+      ],
+      "simple_past": [
+        {"form": "ik sloot af", "example": "Ik sloot de vergadering af."},
+        {"form": "jij sloot af", "example": "Jij sloot de overeenkomst af."}
+      ],
+      "perfect": [
+        {"form": "ik heb afgesloten", "example": "Ik heb de lening afgesloten."}
+      ]
+    },
+    "related_words": {
+      "informal": ["dichtdoen", "afmaken"],
+      "formal": ["beëindigen", "sluiten"]
+    }
+  },
+  {
+    "word": "afstand",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["distance", "detachment (emotional)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afstandsbediening", "op afstand", "verafgelegen"],
+    "examples": {
+      "a1": {"nl": "De afstand is groot.", "en": "The distance is large."},
+      "b1": {"nl": "Ze bewaarde enige afstand van haar collega.", "en": "She kept some distance from her colleague."},
+      "c1": {"nl": "Op afstand lijkt het probleem kleiner dan het in werkelijkheid is.", "en": "From a distance, the problem seems smaller than it actually is."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["distantie", "tussenruimte"],
+      "written": ["afstandelijkheid"]
+    }
+  },
+  {
+    "word": "afstuderen",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "studeren"],
+    "definitions": ["to graduate (from university or college)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afstudering", "studeren", "student", "afgestudeerde"],
+    "examples": {
+      "a1": {"nl": "Ze studeert volgend jaar af.", "en": "She graduates next year."},
+      "b1": {"nl": "Na vijf jaar studeerde hij af aan de Universiteit van Amsterdam.", "en": "After five years he graduated from the University of Amsterdam."},
+      "c1": {"nl": "Elk jaar studeren duizenden studenten af en betreden zij de arbeidsmarkt.", "en": "Every year thousands of students graduate and enter the labour market."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik studeer af", "example": "Ik studeer dit jaar af."},
+        {"form": "jij studeert af", "example": "Jij studeert in juni af."},
+        {"form": "hij/zij studeert af", "example": "Ze studeert af als ingenieur."}
+      ],
+      "simple_past": [
+        {"form": "ik studeerde af", "example": "Ik studeerde af in 2018."},
+        {"form": "jij studeerde af", "example": "Jij studeerde af aan de TU."}
+      ],
+      "perfect": [
+        {"form": "ik heb afgestudeerd", "example": "Ik heb afgestudeerd in de rechten."}
+      ]
+    },
+    "related_words": {
+      "formal": ["afsluiten", "diplomeren"],
+      "written": ["promoveren"]
+    }
+  },
+  {
+    "word": "afval",
+    "part_of_speech": "noun",
+    "gender": "het",
+    "definitions": ["waste, rubbish, garbage"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afvalbak", "afvalverwerking", "recyclen", "vuilnis"],
+    "examples": {
+      "a1": {"nl": "Gooi je afval in de prullenbak.", "en": "Put your rubbish in the bin."},
+      "b1": {"nl": "De gemeente zamelt afval gescheiden in.", "en": "The municipality collects waste separately."},
+      "c1": {"nl": "Het beperken van plastic afval is een prioriteit van het nieuwe milieubeleid.", "en": "Reducing plastic waste is a priority of the new environmental policy."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["rommel", "troep"],
+      "formal": ["restmateriaal", "vuilnis"]
+    }
+  },
+  {
+    "word": "afvallen",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "vallen"],
+    "definitions": ["to fall off, to fall down", "to lose weight"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afval", "afvaller", "vallen", "gewicht"],
+    "examples": {
+      "a1": {"nl": "Hij wil afvallen.", "en": "He wants to lose weight."},
+      "b1": {"nl": "Ze is tien kilo afgevallen na haar dieet.", "en": "She lost ten kilos after her diet."},
+      "c1": {"nl": "Het blad viel af van de boom toen de wind opstak.", "en": "The leaf fell from the tree when the wind picked up."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik val af", "example": "Ik val af door meer te sporten."},
+        {"form": "jij valt af", "example": "Jij valt af door minder te eten."},
+        {"form": "hij/zij valt af", "example": "Ze valt af met een dieet."}
+      ],
+      "simple_past": [
+        {"form": "ik viel af", "example": "Ik viel af door gezonder te eten."},
+        {"form": "jij viel af", "example": "Jij viel af na de training."}
+      ],
+      "perfect": [
+        {"form": "ik ben afgevallen", "example": "Ik ben vijf kilo afgevallen."}
+      ]
+    },
+    "related_words": {
+      "informal": ["slankworden", "vermageren"],
+      "formal": ["gewicht verliezen"]
+    }
+  },
+  {
+    "word": "afvragen",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "vragen"],
+    "reflexive": true,
+    "definitions": ["to wonder, to ask oneself — always used as 'zich afvragen'"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["vraag", "afvraag", "zich afvragen"],
+    "examples": {
+      "a1": {"nl": "Ik vraag me af wat hij denkt.", "en": "I wonder what he's thinking."},
+      "b1": {"nl": "Ze vroeg zich af of ze de juiste keuze had gemaakt.", "en": "She wondered whether she had made the right choice."},
+      "c1": {"nl": "Velen vragen zich af hoe de economie zich zal ontwikkelen na de crisis.", "en": "Many wonder how the economy will develop after the crisis."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik vraag me af", "example": "Ik vraag me af wat er gaat gebeuren."},
+        {"form": "jij vraagt je af", "example": "Jij vraagt je af waarom hij dat deed."},
+        {"form": "hij/zij vraagt zich af", "example": "Ze vraagt zich af of het lukt."}
+      ],
+      "simple_past": [
+        {"form": "ik vroeg me af", "example": "Ik vroeg me af waar hij was."},
+        {"form": "jij vroeg je af", "example": "Jij vroeg je af wat het betekende."}
+      ],
+      "perfect": [
+        {"form": "ik heb me afgevraagd", "example": "Ik heb me afgevraagd of het verstandig was."}
+      ]
+    },
+    "related_words": {
+      "informal": ["benieuwd zijn", "nieuwsgierig zijn"],
+      "formal": ["zich beraden", "zich afvragen"]
+    }
+  },
+  {
+    "word": "afwijken",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "wijken"],
+    "definitions": ["to deviate, to differ, to diverge"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["afwijking", "afwijkend", "wijken"],
+    "examples": {
+      "a1": {"nl": "Hij wijkt af van de regel.", "en": "He deviates from the rule."},
+      "b1": {"nl": "De resultaten wijken af van de verwachtingen.", "en": "The results deviate from the expectations."},
+      "c1": {"nl": "De aannemer week af van de specificaties zonder de opdrachtgever te informeren.", "en": "The contractor deviated from the specifications without informing the client."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik wijk af", "example": "Ik wijk af van het plan."},
+        {"form": "jij wijkt af", "example": "Jij wijkt af van de norm."},
+        {"form": "hij/zij wijkt af", "example": "Hij wijkt af van het gemiddelde."}
+      ],
+      "simple_past": [
+        {"form": "ik week af", "example": "Ik week af van het protocol."},
+        {"form": "jij week af", "example": "Jij week af van de afspraak."}
+      ],
+      "perfect": [
+        {"form": "ik ben afgeweken", "example": "Ik ben afgeweken van de oorspronkelijke route."}
+      ]
+    },
+    "related_words": {
+      "formal": ["verschillen", "divergeren"],
+      "written": ["afwijken van de norm"]
+    }
+  },
+  {
+    "word": "afzien",
+    "part_of_speech": "verb",
+    "separable": true,
+    "separable_parts": ["af", "zien"],
+    "definitions": ["to forgo, to give up on", "to have a hard time, to suffer"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["zien", "afstand doen van"],
+    "examples": {
+      "a1": {"nl": "We zien af van het plan.", "en": "We are giving up on the plan."},
+      "b1": {"nl": "Ze zag af van haar vakantieplannen vanwege het werk.", "en": "She gave up her holiday plans because of work."},
+      "c1": {"nl": "Na lang afzien heeft de atleet besloten zijn carrière te beëindigen.", "en": "After much struggle, the athlete decided to end his career."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik zie af", "example": "Ik zie af van deelname."},
+        {"form": "jij ziet af", "example": "Jij ziet af van het aanbod."},
+        {"form": "hij/zij ziet af", "example": "Ze ziet af van de reis."}
+      ],
+      "simple_past": [
+        {"form": "ik zag af", "example": "Ik zag af van mijn rechten."},
+        {"form": "jij zag af", "example": "Jij zag af van de klacht."}
+      ],
+      "perfect": [
+        {"form": "ik heb afgezien", "example": "Ik heb afgezien van verdere actie."}
+      ]
+    },
+    "related_words": {
+      "formal": ["afstand doen van", "opgeven"],
+      "written": ["renunciëren"]
+    }
+  },
+  {
+    "word": "aldus",
+    "part_of_speech": "adverb",
+    "definitions": ["thus, in this way, as follows"],
+    "register": "formal",
+    "common_errors": null,
+    "word_family": ["zo", "derhalve", "dus"],
+    "examples": {
+      "a1": {"nl": "Aldus sprak de directeur.", "en": "Thus spoke the director."},
+      "b1": {"nl": "Aldus werd besloten dat het project zou doorgaan.", "en": "Thus it was decided that the project would continue."},
+      "c1": {"nl": "Aldus concludeerde de commissie dat verdere maatregelen noodzakelijk zijn.", "en": "Thus the committee concluded that further measures are necessary."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["zo", "op deze manier"],
+      "formal": ["derhalve", "derwijze"]
+    }
+  },
+  {
+    "word": "alternatief",
+    "part_of_speech": "noun",
+    "gender": "het",
+    "definitions": ["alternative, option"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["alternatieven", "alternatief (adj)"],
+    "examples": {
+      "a1": {"nl": "Is er een alternatief?", "en": "Is there an alternative?"},
+      "b1": {"nl": "Ze zochten naar een alternatief voor de dure oplossing.", "en": "They looked for an alternative to the expensive solution."},
+      "c1": {"nl": "Het gebrek aan alternatief liet de onderhandelaars weinig keuze.", "en": "The lack of an alternative left the negotiators little choice."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["optie", "mogelijkheid"],
+      "written": ["substituut"]
+    }
+  },
+  {
+    "word": "ambitie",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["ambition, drive"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["ambitieus", "ambities"],
+    "examples": {
+      "a1": {"nl": "Hij heeft veel ambitie.", "en": "He has a lot of ambition."},
+      "b1": {"nl": "Haar ambitie om directeur te worden dreef haar vooruit.", "en": "Her ambition to become director drove her forward."},
+      "c1": {"nl": "De organisatie heeft grootse ambities op het gebied van duurzaamheid.", "en": "The organisation has grand ambitions in the field of sustainability."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["drive", "doorzettingsvermogen"],
+      "formal": ["aspiratie", "streven"]
+    }
+  },
+  {
+    "word": "amper",
+    "part_of_speech": "adverb",
+    "definitions": ["barely, hardly, scarcely"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["nauwelijks", "bijna niet"],
+    "examples": {
+      "a1": {"nl": "Hij spreekt amper Nederlands.", "en": "He barely speaks Dutch."},
+      "b1": {"nl": "Ze had amper tijd om te eten voor de vergadering begon.", "en": "She barely had time to eat before the meeting started."},
+      "c1": {"nl": "Het project was amper begonnen toen de financiering werd ingetrokken.", "en": "The project had barely started when the funding was withdrawn."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["bijna niet", "nog net niet"],
+      "formal": ["nauwelijks", "ternauwernood"]
+    }
+  },
+  {
+    "word": "anderhalf",
+    "part_of_speech": "adjective",
+    "definitions": ["one and a half"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["half", "tweeënhalf"],
+    "examples": {
+      "a1": {"nl": "Hij wacht anderhalf uur.", "en": "He waits an hour and a half."},
+      "b1": {"nl": "De vergadering duurde anderhalf uur langer dan gepland.", "en": "The meeting lasted an hour and a half longer than planned."},
+      "c1": {"nl": "Anderhalve jaar na de lancering heeft het product al een miljoen gebruikers bereikt.", "en": "A year and a half after the launch, the product has already reached one million users."}
+    },
+    "conjugations": null,
+    "related_words": {}
+  },
+  {
+    "word": "angstig",
+    "part_of_speech": "adjective",
+    "definitions": ["anxious, fearful, scared"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["angst", "angstaanjagend", "angstvallig"],
+    "examples": {
+      "a1": {"nl": "Ze is angstig in het donker.", "en": "She is scared in the dark."},
+      "b1": {"nl": "Het kind keek angstig om zich heen in de drukke menigte.", "en": "The child looked anxiously around in the busy crowd."},
+      "c1": {"nl": "De angstige stilte in de zaal was voelbaar toen de rechter binnenkwam.", "en": "The anxious silence in the room was palpable when the judge entered."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["bang", "zenuwachtig"],
+      "formal": ["bevreesd", "vreesachtig"],
+      "antonyms": ["rustig", "onbevreesd"]
+    }
+  },
+  {
+    "word": "apart",
+    "part_of_speech": "adjective",
+    "definitions": ["separate, distinct", "special, unusual"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["separaat", "aparte"],
+    "examples": {
+      "a1": {"nl": "Dat is een aparte kamer.", "en": "That is a separate room."},
+      "b1": {"nl": "Ze heeft een apart gevoel voor humor.", "en": "She has a distinctive sense of humour."},
+      "c1": {"nl": "De twee kwesties moeten apart van elkaar worden behandeld.", "en": "The two issues must be addressed separately from each other."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["anders", "speciaal"],
+      "formal": ["afzonderlijk", "separaat"]
+    }
+  },
+  {
+    "word": "artikel",
+    "part_of_speech": "noun",
+    "gender": "het",
+    "definitions": ["article (text)", "product, item, object"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["artikelen", "artikelreeks"],
+    "examples": {
+      "a1": {"nl": "Ik lees een artikel.", "en": "I am reading an article."},
+      "b1": {"nl": "Ze schreef een artikel over klimaatverandering voor de krant.", "en": "She wrote an article about climate change for the newspaper."},
+      "c1": {"nl": "Het artikel in de wetgeving biedt bescherming aan werknemers in geval van ontslag.", "en": "The article in the legislation provides protection to employees in the event of dismissal."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["stuk", "ding"],
+      "formal": ["product", "tekst"]
+    }
+  },
+  {
+    "word": "authentiek",
+    "part_of_speech": "adjective",
+    "definitions": ["authentic, genuine"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["authenticiteit"],
+    "examples": {
+      "a1": {"nl": "Dat is een authentiek verhaal.", "en": "That is an authentic story."},
+      "b1": {"nl": "Ze waardeerde zijn authentieke benadering van het probleem.", "en": "She appreciated his authentic approach to the problem."},
+      "c1": {"nl": "Het museum bezit een van de weinige authentieke werken van de schilder.", "en": "The museum possesses one of the few authentic works by the painter."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["echt", "origineel"],
+      "antonyms": ["nep", "nagemaakt"]
+    }
+  },
+  {
+    "word": "avontuur",
+    "part_of_speech": "noun",
+    "gender": "het",
+    "definitions": ["adventure, venture"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["avontuurlijk", "avonturier"],
+    "examples": {
+      "a1": {"nl": "Dat was een groot avontuur!", "en": "That was a great adventure!"},
+      "b1": {"nl": "Ze ging op avontuur in Zuid-Amerika.", "en": "She went on an adventure in South America."},
+      "c1": {"nl": "Het nieuwe project was een avontuur in onbekend terrein voor het gehele team.", "en": "The new project was a venture into unknown territory for the entire team."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["uitje", "beleving"],
+      "formal": ["expeditie", "onderneming"]
+    }
+  },
+  {
+    "word": "balans",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["balance, equilibrium", "balance sheet (financial)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["balanceren", "evenwicht", "onbalans"],
+    "examples": {
+      "a1": {"nl": "Ze zoekt balans in haar leven.", "en": "She is looking for balance in her life."},
+      "b1": {"nl": "Het bedrijf publiceerde een positieve balans aan het eind van het jaar.", "en": "The company published a positive balance sheet at the end of the year."},
+      "c1": {"nl": "Het vinden van de juiste balans tussen werk en privé is een uitdaging voor veel mensen.", "en": "Finding the right balance between work and private life is a challenge for many people."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["evenwicht"],
+      "formal": ["equilibrium", "evenwicht"]
+    }
+  },
+  {
+    "word": "balen",
+    "part_of_speech": "verb",
+    "definitions": ["to be fed up, to be disappointed, to be annoyed"],
+    "register": "informal",
+    "common_errors": null,
+    "word_family": ["baaldag"],
+    "examples": {
+      "a1": {"nl": "Ik baal ervan!", "en": "I'm fed up with it!"},
+      "b1": {"nl": "Ze baalde dat het concert was afgelast.", "en": "She was disappointed that the concert was cancelled."},
+      "c1": {"nl": "De speler baalde enorm van de gemiste kans in de beslissende wedstrijd.", "en": "The player was tremendously frustrated about the missed opportunity in the decisive match."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik baal", "example": "Ik baal van dit weer."},
+        {"form": "jij baalt", "example": "Jij baalt van de uitslag."},
+        {"form": "hij/zij baalt", "example": "Hij baalt van de vertraging."}
+      ],
+      "simple_past": [
+        {"form": "ik baalde", "example": "Ik baalde van de situatie."},
+        {"form": "jij baalde", "example": "Jij baalde van de fout."}
+      ],
+      "perfect": [
+        {"form": "ik heb gebaald", "example": "Ik heb enorm gebaald van die beslissing."}
+      ]
+    },
+    "related_words": {
+      "formal": ["teleurgesteld zijn", "gefrustreerd zijn"]
+    }
+  },
+  {
+    "word": "band",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["bond, tie, connection", "band (music group)", "tyre"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["verbinden", "verbond", "bandlid"],
+    "examples": {
+      "a1": {"nl": "Er is een sterke band tussen hen.", "en": "There is a strong bond between them."},
+      "b1": {"nl": "Ze hebben een hechte band met hun familie.", "en": "They have a close bond with their family."},
+      "c1": {"nl": "De culturele band tussen de twee landen werd versterkt door het uitwisselingsprogramma.", "en": "The cultural bond between the two countries was strengthened by the exchange programme."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["connectie", "link"],
+      "formal": ["verbinding", "relatie"]
+    }
+  },
+  {
+    "word": "baseren",
+    "part_of_speech": "verb",
+    "definitions": ["to base (on), to found (on)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["basis", "gebaseerd"],
+    "examples": {
+      "a1": {"nl": "Ik baseer mijn mening hierop.", "en": "I base my opinion on this."},
+      "b1": {"nl": "Ze baseerde haar beslissing op de beschikbare feiten.", "en": "She based her decision on the available facts."},
+      "c1": {"nl": "Het onderzoek is gebaseerd op een analyse van meer dan duizend casussen.", "en": "The research is based on an analysis of more than a thousand cases."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik baseer", "example": "Ik baseer dit op feiten."},
+        {"form": "jij baseert", "example": "Jij baseert je op aannames."},
+        {"form": "hij/zij baseert", "example": "Ze baseert haar aanpak op ervaring."}
+      ],
+      "simple_past": [
+        {"form": "ik baseerde", "example": "Ik baseerde mijn keuze op onderzoek."},
+        {"form": "jij baseerde", "example": "Jij baseerde je argument op feiten."}
+      ],
+      "perfect": [
+        {"form": "ik heb gebaseerd", "example": "Ik heb mijn plan gebaseerd op die data."}
+      ]
+    },
+    "related_words": {
+      "formal": ["gronden", "funderen"]
+    }
+  },
+  {
+    "word": "beledigen",
+    "part_of_speech": "verb",
+    "definitions": ["to offend, to insult"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["belediging", "beledigend", "aanstoot"],
+    "examples": {
+      "a1": {"nl": "Dat beledigt me.", "en": "That offends me."},
+      "b1": {"nl": "Ze voelde zich beledigd door zijn opmerking.", "en": "She felt offended by his remark."},
+      "c1": {"nl": "De spreker beledigt onbedoeld een deel van zijn publiek met een ongelukkige woordkeuze.", "en": "The speaker unintentionally offended part of his audience with an unfortunate choice of words."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik beledige", "example": "Ik beledige hem niet met opzet."},
+        {"form": "jij beledigt", "example": "Jij beledigt mensen met die opmerking."},
+        {"form": "hij/zij beledigt", "example": "Hij beledigt zijn collega's."}
+      ],
+      "simple_past": [
+        {"form": "ik beledigde", "example": "Ik beledigde hem zonder het te weten."},
+        {"form": "jij beledigde", "example": "Jij beledigde haar met die woorden."}
+      ],
+      "perfect": [
+        {"form": "ik heb beledigd", "example": "Ik heb hem beledigd en wil me verontschuldigen."}
+      ]
+    },
+    "related_words": {
+      "informal": ["kwetsen", "pesten"],
+      "formal": ["kleineren", "denigreren"]
+    }
+  },
+  {
+    "word": "beleven",
+    "part_of_speech": "verb",
+    "definitions": ["to experience, to go through, to live through"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["beleving", "belevenis", "ervaren"],
+    "examples": {
+      "a1": {"nl": "Wat beleef je vandaag?", "en": "What are you experiencing today?"},
+      "b1": {"nl": "Ze beleefde de mooiste zomer van haar leven in Italië.", "en": "She experienced the best summer of her life in Italy."},
+      "c1": {"nl": "De generatie die de oorlog beleefde, draagt de herinneringen mee voor de rest van hun leven.", "en": "The generation that lived through the war carries the memories for the rest of their lives."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik beleef", "example": "Ik beleef iets bijzonders."},
+        {"form": "jij beleeft", "example": "Jij beleeft het op een andere manier."},
+        {"form": "hij/zij beleeft", "example": "Ze beleeft een moeilijke periode."}
+      ],
+      "simple_past": [
+        {"form": "ik beleefde", "example": "Ik beleefde een onvergetelijk avontuur."},
+        {"form": "jij beleefde", "example": "Jij beleefde een spannende dag."}
+      ],
+      "perfect": [
+        {"form": "ik heb beleefd", "example": "Ik heb veel mooie dingen beleefd."}
+      ]
+    },
+    "related_words": {
+      "informal": ["meemaken", "doormaken"],
+      "formal": ["ondergaan", "ervaren"]
+    }
+  },
+  {
+    "word": "beluisteren",
+    "part_of_speech": "verb",
+    "definitions": ["to listen to (attentively)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["luisteren", "luisteraar"],
+    "examples": {
+      "a1": {"nl": "Ik beluister het liedje.", "en": "I listen to the song."},
+      "b1": {"nl": "Ze beluisterde zijn verhaal met aandacht.", "en": "She listened to his story attentively."},
+      "c1": {"nl": "De muziekcriticus beluisterde het nieuwe album met grote aandacht voor detail.", "en": "The music critic listened to the new album with great attention to detail."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik beluister", "example": "Ik beluister de podcast."},
+        {"form": "jij beluistert", "example": "Jij beluistert de opname."},
+        {"form": "hij/zij beluistert", "example": "Ze beluistert zijn argumenten."}
+      ],
+      "simple_past": [
+        {"form": "ik beluisterde", "example": "Ik beluisterde het interview aandachtig."},
+        {"form": "jij beluisterde", "example": "Jij beluisterde de muziek."}
+      ],
+      "perfect": [
+        {"form": "ik heb beluisterd", "example": "Ik heb het nummer beluisterd."}
+      ]
+    },
+    "related_words": {
+      "informal": ["luisteren naar"],
+      "formal": ["aanhoren", "bestuderen"]
+    }
+  },
+  {
+    "word": "benauwd",
+    "part_of_speech": "adjective",
+    "definitions": ["stuffy, airless", "claustrophobic, suffocating", "short of breath"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["benauwdheid", "nauw"],
+    "examples": {
+      "a1": {"nl": "Het is benauwd in deze kamer.", "en": "It is stuffy in this room."},
+      "b1": {"nl": "Ze voelde zich benauwd in de volle lift.", "en": "She felt claustrophobic in the crowded lift."},
+      "c1": {"nl": "Door de hitte werd de sfeer in het stadion steeds benauwder.", "en": "Because of the heat, the atmosphere in the stadium became increasingly stifling."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["stikvol", "claustrofobisch"],
+      "formal": ["bedompt", "verstikkend"],
+      "antonyms": ["ruim", "luchtig"]
+    }
+  },
+  {
+    "word": "benieuwd",
+    "part_of_speech": "adjective",
+    "definitions": ["curious, eager to find out"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["nieuwsgierig", "curiositeit"],
+    "examples": {
+      "a1": {"nl": "Ik ben benieuwd!", "en": "I'm curious!"},
+      "b1": {"nl": "Ze was benieuwd naar de uitslag van het examen.", "en": "She was curious about the exam results."},
+      "c1": {"nl": "De jury was benieuwd naar de motivatie achter de opvallende ontwerpkeuzes.", "en": "The jury was curious about the motivation behind the striking design choices."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["nieuwsgierig"],
+      "formal": ["geïnteresseerd"]
+    }
+  },
+  {
+    "word": "bereikbaar",
+    "part_of_speech": "adjective",
+    "definitions": ["reachable, accessible", "contactable, available"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bereiken", "bereikbaarheid", "onbereikbaar"],
+    "examples": {
+      "a1": {"nl": "Is hij bereikbaar?", "en": "Is he available?"},
+      "b1": {"nl": "Het dorp is moeilijk bereikbaar met het openbaar vervoer.", "en": "The village is difficult to reach by public transport."},
+      "c1": {"nl": "De minister is de hele week niet bereikbaar vanwege internationale besprekingen.", "en": "The minister is not available all week due to international talks."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["toegankelijk", "beschikbaar"],
+      "antonyms": ["onbereikbaar", "ontoegankelijk"]
+    }
+  },
+  {
+    "word": "bereiken",
+    "part_of_speech": "verb",
+    "definitions": ["to reach, to get to", "to achieve, to accomplish", "to contact (someone)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bereikbaar", "bereik", "bereikbaarheid"],
+    "examples": {
+      "a1": {"nl": "We bereiken het doel.", "en": "We reach the goal."},
+      "b1": {"nl": "Ze bereikte de top van de berg na een zware klim.", "en": "She reached the top of the mountain after a hard climb."},
+      "c1": {"nl": "Het bedrijf bereikte een mijlpaal door zijn honderdduizendste klant te verwelkomen.", "en": "The company reached a milestone by welcoming its hundred-thousandth customer."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik bereik", "example": "Ik bereik hem niet per telefoon."},
+        {"form": "jij bereikt", "example": "Jij bereikt je doel."},
+        {"form": "hij/zij bereikt", "example": "Ze bereikt haar maximale snelheid."}
+      ],
+      "simple_past": [
+        {"form": "ik bereikte", "example": "Ik bereikte de finish als eerste."},
+        {"form": "jij bereikte", "example": "Jij bereikte je doel."}
+      ],
+      "perfect": [
+        {"form": "ik heb bereikt", "example": "Ik heb veel bereikt dit jaar."}
+      ]
+    },
+    "related_words": {
+      "informal": ["halen", "komen bij"],
+      "formal": ["realiseren", "bewerkstelligen"]
+    }
+  },
+  {
+    "word": "bericht",
+    "part_of_speech": "noun",
+    "gender": "het",
+    "definitions": ["message, text", "news, report"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["berichten", "nieuwsbericht", "mededeling"],
+    "examples": {
+      "a1": {"nl": "Ik stuur je een bericht.", "en": "I'll send you a message."},
+      "b1": {"nl": "Ze ontving een bericht dat haar sollicitatie was afgewezen.", "en": "She received a message that her application had been rejected."},
+      "c1": {"nl": "Het bericht over de fusie lekte uit voordat de officiële aankondiging werd gedaan.", "en": "The news of the merger leaked before the official announcement was made."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["berichtje", "appje"],
+      "formal": ["mededeling", "rapport"]
+    }
+  },
+  {
+    "word": "bescheiden",
+    "part_of_speech": "adjective",
+    "definitions": ["modest, humble", "modest in size or amount"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bescheidenheid", "onbescheiden"],
+    "examples": {
+      "a1": {"nl": "Hij is erg bescheiden.", "en": "He is very modest."},
+      "b1": {"nl": "Ze maakte bescheiden vorderingen met haar taalstudie.", "en": "She made modest progress with her language studies."},
+      "c1": {"nl": "Ondanks zijn enorme succes bleef de wetenschapper bescheiden over zijn bijdragen aan het vakgebied.", "en": "Despite his enormous success, the scientist remained modest about his contributions to the field."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["nuchter", "niet opschepperig"],
+      "formal": ["nederig", "ingetogen"],
+      "antonyms": ["arrogant", "ijdel"]
+    }
+  },
+  {
+    "word": "beslissing",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["decision, choice"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["beslissen", "besluit", "beslissend", "besluitvaardig"],
+    "examples": {
+      "a1": {"nl": "Dat is een moeilijke beslissing.", "en": "That is a difficult decision."},
+      "b1": {"nl": "Ze nam de beslissing om haar baan op te geven en te reizen.", "en": "She made the decision to quit her job and travel."},
+      "c1": {"nl": "De beslissing van de rechtbank had verstrekkende gevolgen voor het bedrijfsbeleid.", "en": "The court's decision had far-reaching consequences for company policy."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["keuze", "stap"],
+      "formal": ["besluit", "resolutie"]
+    }
+  },
+  {
+    "word": "besluiten",
+    "part_of_speech": "verb",
+    "definitions": ["to decide, to resolve", "to conclude, to end with"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["besluit", "beslissing", "besluitvaardig"],
+    "examples": {
+      "a1": {"nl": "Ik besluit om te gaan.", "en": "I decide to go."},
+      "b1": {"nl": "Ze besloot haar studie te stoppen na een moeilijk jaar.", "en": "She decided to stop her studies after a difficult year."},
+      "c1": {"nl": "De raad besloot unaniem om het voorstel goed te keuren na uitgebreid debat.", "en": "The council decided unanimously to approve the proposal after extensive debate."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik besluit", "example": "Ik besluit te blijven."},
+        {"form": "jij besluit", "example": "Jij besluit wat er gebeurt."},
+        {"form": "hij/zij besluit", "example": "Ze besluit te vertrekken."}
+      ],
+      "simple_past": [
+        {"form": "ik besloot", "example": "Ik besloot het anders te doen."},
+        {"form": "jij besloot", "example": "Jij besloot niet mee te doen."}
+      ],
+      "perfect": [
+        {"form": "ik heb besloten", "example": "Ik heb besloten te stoppen."}
+      ]
+    },
+    "related_words": {
+      "informal": ["kiezen", "beslissen"],
+      "formal": ["resolveren", "vaststellen"]
+    }
+  },
+  {
+    "word": "bestaan",
+    "part_of_speech": "verb",
+    "definitions": ["to exist", "to consist of"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bestaand", "bestaansrecht", "bestaansmiddelen"],
+    "examples": {
+      "a1": {"nl": "Draken bestaan niet.", "en": "Dragons don't exist."},
+      "b1": {"nl": "Het team bestaat uit vijf mensen.", "en": "The team consists of five people."},
+      "c1": {"nl": "De organisatie bestaat al meer dan honderd jaar en heeft een rijke geschiedenis.", "en": "The organisation has existed for more than a hundred years and has a rich history."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik besta", "example": "Ik besta om een reden."},
+        {"form": "jij bestaat", "example": "Het probleem bestaat al jaren."},
+        {"form": "hij/zij bestaat", "example": "Het bedrijf bestaat al twintig jaar."}
+      ],
+      "simple_past": [
+        {"form": "ik bestond", "example": "Het bedrijf bestond al in 1900."},
+        {"form": "jij bestond", "example": "Jij bestond toen nog niet."}
+      ],
+      "perfect": [
+        {"form": "ik heb bestaan", "example": "Dit idee heeft al eeuwen bestaan."}
+      ]
+    },
+    "related_words": {
+      "formal": ["existeren", "voorkomen"],
+      "written": ["aanwezig zijn"]
+    }
+  },
+  {
+    "word": "bestand",
+    "part_of_speech": "noun",
+    "gender": "het",
+    "definitions": ["file (computer)", "truce, ceasefire"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bestanden", "wapenstilstand"],
+    "examples": {
+      "a1": {"nl": "Sla het bestand op.", "en": "Save the file."},
+      "b1": {"nl": "De twee partijen sloten een bestand na de gevechten.", "en": "The two parties agreed to a truce after the fighting."},
+      "c1": {"nl": "Het bestand bevatte gevoelige informatie die per ongeluk werd gedeeld.", "en": "The file contained sensitive information that was accidentally shared."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["document", "file"],
+      "formal": ["staakt-het-vuren", "wapenstilstand"]
+    }
+  },
+  {
+    "word": "bestemming",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["destination", "purpose, intended use"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bestemmen", "eindbestemming", "bestemmingsplan"],
+    "examples": {
+      "a1": {"nl": "Wat is onze bestemming?", "en": "What is our destination?"},
+      "b1": {"nl": "Parijs is een populaire bestemming voor toeristen.", "en": "Paris is a popular destination for tourists."},
+      "c1": {"nl": "Het gebouw heeft een nieuwe bestemming gekregen als cultureel centrum voor de wijk.", "en": "The building has been given a new purpose as a cultural centre for the neighbourhood."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["eindpunt", "plek"],
+      "formal": ["eindbestemming", "doel"]
+    }
+  },
+  {
+    "word": "betaalbaar",
+    "part_of_speech": "adjective",
+    "definitions": ["affordable, within budget", "payable"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["betalen", "betaling", "betaalbaarheid", "onbetaalbaar"],
+    "examples": {
+      "a1": {"nl": "Dit huis is betaalbaar.", "en": "This house is affordable."},
+      "b1": {"nl": "Ze zochten naar een betaalbare oplossing voor het huisvestingsprobleem.", "en": "They looked for an affordable solution to the housing problem."},
+      "c1": {"nl": "Het gemeentelijk beleid richt zich op het waarborgen van betaalbare huurwoningen in de stad.", "en": "The municipal policy focuses on ensuring affordable rental housing in the city."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "informal": ["goedkoop", "te betalen"],
+      "formal": ["financierbaar", "haalbaar"],
+      "antonyms": ["onbetaalbaar", "te duur"]
+    }
+  },
+  {
+    "word": "betogen",
+    "part_of_speech": "verb",
+    "definitions": ["to argue, to contend", "to demonstrate, to march (in protest)"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["betoog", "demonstratie", "protestmars"],
+    "examples": {
+      "a1": {"nl": "Ze betogen voor betere lonen.", "en": "They are demonstrating for better wages."},
+      "b1": {"nl": "Hij betoogde dat de nieuwe wet onrechtvaardig was.", "en": "He argued that the new law was unjust."},
+      "c1": {"nl": "Duizenden mensen betoogden vredig in de hoofdstad voor strengere klimaatmaatregelen.", "en": "Thousands of people demonstrated peacefully in the capital for stricter climate measures."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik betoog", "example": "Ik betoog dat dit fout is."},
+        {"form": "jij betoogt", "example": "Jij betoogt voor gelijke rechten."},
+        {"form": "hij/zij betoogt", "example": "Ze betoogt op het plein."}
+      ],
+      "simple_past": [
+        {"form": "ik betoogde", "example": "Ik betoogde dat het systeem moest veranderen."},
+        {"form": "jij betoogde", "example": "Jij betoogde mee in de mars."}
+      ],
+      "perfect": [
+        {"form": "ik heb betoogd", "example": "Ik heb betoogd dat dit niet eerlijk is."}
+      ]
+    },
+    "related_words": {
+      "informal": ["demonstreren", "marcheren"],
+      "formal": ["pleiten", "redeneren"]
+    }
+  },
+  {
+    "word": "beurs",
+    "part_of_speech": "noun",
+    "gender": "de",
+    "definitions": ["stock exchange, stock market", "grant, scholarship", "fair, expo"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["beurskoers", "beursgenoteerd", "studiebeurs"],
+    "examples": {
+      "a1": {"nl": "De beurs stijgt vandaag.", "en": "The stock market rises today."},
+      "b1": {"nl": "Ze ontving een beurs om haar studie in het buitenland te financieren.", "en": "She received a scholarship to finance her studies abroad."},
+      "c1": {"nl": "De internationale handelsbeurs trok dit jaar meer dan honderdduizend bezoekers.", "en": "The international trade fair attracted more than one hundred thousand visitors this year."}
+    },
+    "conjugations": null,
+    "related_words": {
+      "formal": ["aandelenbeurs", "subsidiebeurs"]
+    }
+  },
+  {
+    "word": "bevestigen",
+    "part_of_speech": "verb",
+    "definitions": ["to confirm, to verify", "to fasten, to attach"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bevestiging", "bevestigend"],
+    "examples": {
+      "a1": {"nl": "Kun je dit bevestigen?", "en": "Can you confirm this?"},
+      "b1": {"nl": "Ze bevestigde haar aanwezigheid bij het evenement.", "en": "She confirmed her attendance at the event."},
+      "c1": {"nl": "De woordvoerder weigerde de berichten in de media te bevestigen noch te ontkennen.", "en": "The spokesperson refused to confirm or deny the reports in the media."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik bevestig", "example": "Ik bevestig de afspraak."},
+        {"form": "jij bevestigt", "example": "Jij bevestigt de informatie."},
+        {"form": "hij/zij bevestigt", "example": "Ze bevestigt haar deelname."}
+      ],
+      "simple_past": [
+        {"form": "ik bevestigde", "example": "Ik bevestigde de reservering."},
+        {"form": "jij bevestigde", "example": "Jij bevestigde de afspraak per mail."}
+      ],
+      "perfect": [
+        {"form": "ik heb bevestigd", "example": "Ik heb de boeking bevestigd."}
+      ]
+    },
+    "related_words": {
+      "informal": ["oké geven"],
+      "formal": ["bekrachtigen", "ratificeren"]
+    }
+  },
+  {
+    "word": "bewaren",
+    "part_of_speech": "verb",
+    "definitions": ["to keep, to store", "to preserve, to conserve"],
+    "register": null,
+    "common_errors": null,
+    "word_family": ["bewaring", "bewaarplaats", "bewaarder"],
+    "examples": {
+      "a1": {"nl": "Bewaar dit goed.", "en": "Keep this safe."},
+      "b1": {"nl": "Ze bewaart alle brieven die ze van haar grootmoeder heeft gekregen.", "en": "She keeps all the letters she received from her grandmother."},
+      "c1": {"nl": "Het museum bewaart de kunstwerken onder gecontroleerde omstandigheden om beschadiging te voorkomen.", "en": "The museum stores the artworks under controlled conditions to prevent damage."}
+    },
+    "conjugations": {
+      "present": [
+        {"form": "ik bewaar", "example": "Ik bewaar de bonnetjes."},
+        {"form": "jij bewaart", "example": "Jij bewaart de documenten."},
+        {"form": "hij/zij bewaart", "example": "Ze bewaart alles zorgvuldig."}
+      ],
+      "simple_past": [
+        {"form": "ik bewaarde", "example": "Ik bewaarde de foto's in een album."},
+        {"form": "jij bewaarde", "example": "Jij bewaarde zijn geheim."}
+      ],
+      "perfect": [
+        {"form": "ik heb bewaard", "example": "Ik heb de brieven bewaard."}
+      ]
+    },
+    "related_words": {
+      "informal": ["houden", "opslaan"],
+      "formal": ["conserveren", "archiveren"]
     }
   }
 ]

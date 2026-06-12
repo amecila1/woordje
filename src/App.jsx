@@ -9,14 +9,14 @@ export default function App() {
   const [notFound, setNotFound] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  function handleSearch(word) {
+  async function handleSearch(word) {
     const normalized = word.trim().toLowerCase();
     if (!normalized) return;
     setQuery(normalized);
     setLoading(true);
     setResult(null);
     setNotFound(false);
-    const entry = searchWord(normalized);
+    const entry = await searchWord(normalized);
     setResult(entry);
     setNotFound(!entry);
     setLoading(false);

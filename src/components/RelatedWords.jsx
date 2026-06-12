@@ -2,6 +2,7 @@ const GROUP_LABELS = {
   informal: 'Informal',
   formal: 'Formal',
   written: 'Written',
+  antonyms: 'Antonyms',
 };
 
 export default function RelatedWords({ relatedWords, onSearch }) {

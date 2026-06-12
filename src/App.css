@@ -18,6 +18,8 @@
   --badge-formal-text: #0C447C;
   --badge-written-bg: #EEEDFE;
   --badge-written-text: #3C3489;
+  --badge-antonyms-bg: #FEEDED;
+  --badge-antonyms-text: #7C1111;
 
   --error-bg: #FAEEDA;
   --error-border: #FAC775;
@@ -277,6 +279,11 @@ button {
 .badge-separable {
   background: #EAF1FB;
   color: #2D4E82;
+}
+
+.badge-reflexive {
+  background: #E6F6EF;
+  color: #1A6641;
   border: 1px solid #AABFDE;
 }
 
@@ -520,6 +527,11 @@ button {
 .related-group-label.written {
   background: var(--badge-written-bg);
   color: var(--badge-written-text);
+}
+
+.related-group-label.antonyms {
+  background: var(--badge-antonyms-bg);
+  color: var(--badge-antonyms-text);
 }
 
 .related-words-list {

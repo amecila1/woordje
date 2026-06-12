@@ -26,6 +26,7 @@ export default function WordResult({ entry, onSearch }) {
     related_words,
     separable,
     separable_parts,
+    reflexive,
   } = entry;
 
   const hasRelated = related_words || (word_family && word_family.length > 0);
@@ -40,6 +41,7 @@ export default function WordResult({ entry, onSearch }) {
             {gender && <span className="badge badge-gender">{gender}</span>}
             {part_of_speech && <span className="badge badge-pos">{part_of_speech}</span>}
             {separable && <span className="badge badge-separable">separable</span>}
+            {reflexive && <span className="badge badge-reflexive">reflexive</span>}
             <RegisterBadge register={register} />
           </div>
         </div>
